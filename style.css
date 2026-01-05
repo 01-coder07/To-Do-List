@@ -1,0 +1,99 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(82, 82, 221);
+    height:100vh;
+}
+.outerDiv{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ /* background-color: azure; */
+}
+.inputBox{
+  display: flex;
+  gap:15px;
+}
+.toDoList{
+ background-color: white;
+ width: 700px;
+ min-width: 300px;
+ padding: 30px;
+ border-radius: 20px;
+ display: flex;
+ flex-direction: column;
+ gap:20px;
+ 
+}
+#giveTask{
+    width:100%;
+    min-height: 4rem;
+    border-radius: 10px;
+    padding : 0 20px;
+    font-size: 1.5rem;
+    font-family: "Caveat", cursive;
+    
+}
+#addBtn{
+    height: 4rem;
+    width: 120px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(82, 82, 221);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+#addBtn:hover{
+    background-color: blue;
+}
+ .list{
+    padding:10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    font-family: "Caveat", cursive;
+    font-weight: bold;
+ }
+.deletebtn {
+    height:50px;
+    width: 100px;
+    border-radius: 20px;
+    background-color:rgb(21, 21, 144);
+    color:whitesmoke;
+    padding:10px 20px;
+    font-family: "Caveat", cursive;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.deletebtn:hover {
+  background: #e63939;
+}
+
+.outerDiv .toDoList h1{
+    text-align: center;
+}
+
+.editBtn{
+    height: 50px;
+    width:100px;
+    border-radius: 20px;
+    background-color:rgb(21, 21, 144);
+    color:whitesmoke;
+     padding:10px 20px;
+    font-family: "Caveat", cursive;
+    font-size:12px;
+    cursor:pointer;
+}
+.editBtn:hover{
+    background-color: grey;
+}
